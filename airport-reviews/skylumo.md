@@ -235,6 +235,6 @@ SKYLUMO 是一个**特色非常鲜明的机场**——它的全球覆盖和不�
 - 对低延迟有严格要求的游戏玩家
 - 追求IEPL专线极致稳定性的重度用户
 
-**一句话：** 不需要全球覆盖？选[万达云](https://api.huanghaiwan.com/go/万达云)或[酷酷云](https://api.huanghaiwan.com/go/酷酷云)。需要80+国家随意切换？全球只有 SKYLUMO 做得到这个价位——[👉 试试SKYLUMO](https://api.huanghaiwan.com/go/SKYLUMO)。
+**一句话：** 不需要全球覆盖？选[万达云](https://api.huanghaiwan.com/go/万达云)（**已于 10 月停运，入口现在是停运提示页**）或[酷酷云](https://api.huanghaiwan.com/go/酷酷云)。需要80+国家随意切换？全球只有 SKYLUMO 做得到这个价位——[👉 试试SKYLUMO](https://api.huanghaiwan.com/go/SKYLUMO)。
 
 *本文包含推广链接。*
