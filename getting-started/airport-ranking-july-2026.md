@@ -115,7 +115,7 @@
 | [**扬帆云**](https://api.huanghaiwan.com/go/扬帆云) | 新晋 | ¥19.99/月 100GB（2台） · ¥29.99/月 200GB（3台） · ¥39.99/月 400GB（4台） |
 | [**暮光加速**](https://api.huanghaiwan.com/go/暮光加速) | 高端 | ¥20/月 120GB · ¥40/月 240GB · ¥100/月 700GB |
 | [**SakuraCat**](https://api.huanghaiwan.com/go/SakuraCat) | 小流量低价，基础节点只有 5 个地区 | ¥3.8/月 10GB（3台） · ¥5.8/月 45GB（3台） · ¥8.8/月 95GB（3台） |
-| [**prprCloud**](https://api.huanghaiwan.com/go/prprCloud) | 单档大流量，不限设备 | ¥15/月 1000GB（不限设备） |
+| [**prprCloud**](https://api.huanghaiwan.com/go/prprCloud) | 单档按流量自选，不限设备 | ¥15/月 120GB 起（同一档位流量可自选到 1000GB，价随流量走；不限设备） |
 
 > 📌 **价格来源说明**：表中**加粗**的仙路湾、大象网络取自官网面板；其余为叶老大维护的套餐记录，12 月 1 日重核过一轮。机场换挡调价很常见，下单前请以官网实时价为准。
 
