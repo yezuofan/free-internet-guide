@@ -140,7 +140,7 @@ GIT_TRACE=1 git lfs pull
 
 | 仓库 | 体积 | 100GB 档能克隆 | 110GB 档 | 384GB 档 |
 |:--|--:|--:|--:|--:|
-| `git/git` | 319 MB | 320 次 | 352 次 | 1231 次 |
+| `git/git` | 319 MB | 321 次 | 353 次 | 1232 次 |
 | `microsoft/vscode` | 1.73 GB | 57 次 | 63 次 | 221 次 |
 | `torvalds/linux` | 6.18 GB | 16 次 | 17 次 | 62 次 |
 
