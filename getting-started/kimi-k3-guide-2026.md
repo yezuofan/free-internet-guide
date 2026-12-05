@@ -43,4 +43,6 @@
 
 > 📍 本文发布于 2026-07-18。开源权重预计 2026-07-27 放出。
 >
-> **网络工具推荐：** [自由猫](https://api.huanghaiwan.com/go/自由猫)（¥8/月体验）· [光年梯](https://api.huanghaiwan.com/go/光年梯)（¥18/月入门）· [万达云](https://api.huanghaiwan.com/go/万达云)（¥16.8/月性价比）· [SKYLUMO](https://api.huanghaiwan.com/go/SKYLUMO)（¥6.99/月备用）
+> **网络工具推荐：** [自由猫](https://api.huanghaiwan.com/go/自由猫)（¥8/月体验）· [光年梯](https://api.huanghaiwan.com/go/光年梯)（¥18/月入门 🚨 **已停运**）· [万达云](https://api.huanghaiwan.com/go/万达云)（¥16.8/月性价比 🚨 **已停运**）· [SKYLUMO](https://api.huanghaiwan.com/go/SKYLUMO)（¥6.99/月备用 🚨 **已停运**）
+>
+> 🚨 **2026-12-06 状态更新：** 上面三家（光年梯 / 万达云 / SKYLUMO）均已停运，原链接现在跳转到停运说明页，**请勿按原价新购或续费**。本行保留为历史记录，当前可用的仍是自由猫。 
