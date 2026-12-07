@@ -141,7 +141,7 @@ rules:
 
 新华云注意一档之差：vip1 的 20G 档 ¥5.19 只解锁部分节点，vip3 的 20G 档 ¥10.39 才是全部节点，差五块二换整个节点池，一般建议直接跳过 vip1。
 
-名单与逐档价看 [跨境线路总表](getting-started/airport-ranking-july-2026.md)。
+名单与逐档价看 [跨境线路总表](airport-ranking-july-2026.md)。
 
 ## 九、常被问到的几个问题
 

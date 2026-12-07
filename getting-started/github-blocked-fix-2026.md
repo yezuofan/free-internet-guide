@@ -162,7 +162,7 @@ GIT_TRACE=1 git lfs pull
 
 仙路湾 ¥20 那档值一提的是同价位里写明了 IEPL 专线 + ISP 住宅 IP。新华云更值得记：vip1 的 20G 档 ¥5.19 只解锁部分节点，vip3 的 20G 档 ¥10.39 才给全部节点，多花五块二换的是整个节点池，我一般劝人跳过 vip1。
 
-更全的名单和逐档价比看[机场跨境线路总表](getting-started/airport-ranking-july-2026.md)。
+更全的名单和逐档价比看[机场跨境线路总表](airport-ranking-july-2026.md)。
 
 ## 十、几个被问烂的问题
 
