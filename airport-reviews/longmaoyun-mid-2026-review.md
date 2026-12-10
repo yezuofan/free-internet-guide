@@ -1,6 +1,6 @@
 ---
-title: 龙猫云 2026年中更新评测
-description: 全IPLC专线无限速，¥15/月入门，不限设备。2026年7月更新评测。
+title: 龙猫云 2026年中更新评测（已跑路 2026-10，勿新购）
+description: 龙猫云已确认跑路（2026-10）：全节点 timeout、客服仅机器人回复。本文为跑路前的全 IPLC 专线实测存档，附退款路径与同价位替代机场。
 url: https://api.huanghaiwan.com/go/龙猫云
 tags: [机场, IPLC, 专线, 便宜]
 update_date: "2026-07-12"

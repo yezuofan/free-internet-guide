@@ -1,6 +1,6 @@
 ---
-title: 龙猫云
-description: 龙猫云机场评测 — 全IPLC专线无限速，原生IP，¥15/月入门
+title: 龙猫云（已跑路 2026-10，退款与替代见正文）
+description: 龙猫云已确认跑路（2026-10-15）——全节点 timeout、客服只剩机器人回复。本文是跑路前的全 IPLC 专线实测存档，正文给出退款路径与同价位替代机场。
 url: https://api.huanghaiwan.com/go/龙猫云  # ⚠️ 2026-10 已停运
 tags: [机场, IPLC, 专线, 便宜]
 update_date: "2026-06-08"
