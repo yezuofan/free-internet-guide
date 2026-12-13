@@ -44,7 +44,7 @@
 我特地去查了别家，因为「年付打折」被这行当成理所当然：
 
 - **真打折的**：[自由猫](https://api.huanghaiwan.com/go/自由猫) 田园猫 19.9/月、年付 202（按月付算要 238.8，省 36.8，约八五折）；[仙路湾](https://api.huanghaiwan.com/go/仙路湾) 高级会员 20/月、年付 204（省 36）
-- **整乘不折的**：扬帆云 LV1 19.99/月、年付 239.88；[新华云](https://api.huanghaiwan.com/go/新华云) vip1 5.19/月、年付 62.28
+- **整乘不折的**：扬帆云 LV1 19.99/月、年付 239.88；[新华云（⚠️ 2026-12-14 复核：入口连续 5 天不可达）](https://api.huanghaiwan.com/go/新华云) vip1 5.19/月、年付 62.28
 - **挑周期的**：WGetCloud 基础专线 119/月，季付 357 正好是三个 119，年付却只要 1188（折每月 99，比按月付满一年省 240）——同一个产品，季付不折、年付真折，不能拿一个周期推另一个
 
 准确结论：**年付折不折取决于哪一家，不取决于行业惯例**。prprCloud 属于不折那拨，所以你真要长用也别急着押年，月付最灵活。
@@ -60,7 +60,7 @@
 | **[prprCloud](https://api.huanghaiwan.com/go/prprCloud)** | **Aurora Access** | **¥15** | **120GB 起** | **¥0.1250** | **不限** |
 | [仙路湾](https://api.huanghaiwan.com/go/仙路湾) | 高级会员 | ¥20 | 100GB | ¥0.2000 | 5 台 |
 | [SS-ID](https://api.huanghaiwan.com/go/SS-ID) | 100G 月流量 | ¥20 | 100GB | ¥0.2000 | 5 台 |
-| [新华云](https://api.huanghaiwan.com/go/新华云) | vip3 50G | ¥11.69 | 50GB | ¥0.2338 | 3 台 |
+| [新华云（⚠️ 2026-12-14 复核：入口连续 5 天不可达）](https://api.huanghaiwan.com/go/新华云) | vip3 50G | ¥11.69 | 50GB | ¥0.2338 | 3 台 |
 
 它落在中段：比瑶瑶和自由猫那个 200GB 档贵，比仙路湾、SS-ID、新华云便宜。这张表只比「入门那一档的单价」——它 120GB 以上的档位价格页面上没有，我也不猜。
 
@@ -100,7 +100,7 @@
 | [仙路湾](https://api.huanghaiwan.com/go/仙路湾) | 高级会员 | ¥20 | 100GB | 5 台 | 中转线路 IEPL专线 | 要专线、要账号环境 |
 | [prprCloud](https://api.huanghaiwan.com/go/prprCloud) | Aurora Access | ¥15 | 120GB 起 | 不限 | 速度不限；2+ 运营商接入；20+ 边缘网络；广泛地区流媒体访问解锁 | 设备多、流量不大 |
 | [瑶瑶领先](https://api.huanghaiwan.com/go/瑶瑶领先) | 大流量套餐 | ¥9.9 | 384GB | 3 台 | 等级 Lv.1；连接速度 300Mbps | 预算优先跑量 |
-| [新华云](https://api.huanghaiwan.com/go/新华云) | vip3 50G | ¥11.69 | 50GB | 3 台 | 解锁 [VIP3] 全部节点；支持 Gemini / ChatGPT | 低价试水 |
+| [新华云（⚠️ 2026-12-14 复核：入口连续 5 天不可达）](https://api.huanghaiwan.com/go/新华云) | vip3 50G | ¥11.69 | 50GB | 3 台 | 解锁 [VIP3] 全部节点；支持 Gemini / ChatGPT | 低价试水 |
 | [SS-ID](https://api.huanghaiwan.com/go/SS-ID) | 100G 月流量 | ¥20 | 100GB | 5 台 | IEPL专线加速；99.9%稳定运行保障 | 要明文 SLA |
 
 组合上常提两个：自由猫田园猫当主力 + 仙路湾高级会员管账号环境，19.9 加 20，约 40 元/月；压成本就瑶瑶跑量 + 自由猫兜底，约 30 元。prprCloud 更适合当第三条线——设备多的时候补位，15 元不心疼。完整排行看 [机场总表](https://huanghaiwan.com/posts/airport-ranking-july-2026/)。

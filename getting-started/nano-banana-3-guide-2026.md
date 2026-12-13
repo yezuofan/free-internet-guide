@@ -83,7 +83,7 @@ Google 把 Nano Banana 3 和 GPT-Image-2.5 摆在同一张评测表上，结果�
 
 | 机场 | 档位 | 月费 | 流量 / 设备 | 该档原文要点 |
 |:--|:--|--:|:--|:--|
-| [新华云](https://api.huanghaiwan.com/go/新华云) | vip3 20G | ¥10.39 | 20GB / 3 台 | 「支持 Gemini / ChatGPT / Netflix 等 AI 与流媒体」「无限制速度」 |
+| [新华云（⚠️ 2026-12-14 复核：入口连续 5 天不可达）](https://api.huanghaiwan.com/go/新华云) | vip3 20G | ¥10.39 | 20GB / 3 台 | 「支持 Gemini / ChatGPT / Netflix 等 AI 与流媒体」「无限制速度」 |
 | [仙路湾](https://api.huanghaiwan.com/go/仙路湾) | 基础会员 | ¥10 | 50GB / 3 台 | 「普通入口」「机房IP + ISP住宅IP」 |
 | [仙路湾](https://api.huanghaiwan.com/go/仙路湾) | 高级会员 | ¥20 | 100GB / 5 台 | 「IEPL专线」「机房IP + ISP住宅IP」 |
 | [自由猫](https://api.huanghaiwan.com/go/自由猫) | 流浪猫 | ¥12 | 100GB / 3 台 | 「200Mbps」「解锁主流流媒体及AI」「60+节点」「仅官方客户端」 |
