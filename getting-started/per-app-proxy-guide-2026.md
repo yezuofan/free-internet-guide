@@ -86,7 +86,7 @@ Shadowrocket、Stash、Surge 都没有「选择 App」这一项，不是客户�
 | [仙路湾](https://api.huanghaiwan.com/go/仙路湾) | ¥10 / 50GB / 月 | 3 台 | 手机平板电脑刚好三台，这档写「普通入口」，专线从 ¥20 起，优惠码 `xlw9` 九折 |
 | [SS-ID](https://api.huanghaiwan.com/go/SS-ID) | ¥20 / 100GB / 月 | 5 台 | 五台设备，这档就写 IEPL 专线加速 |
 | [瑶瑶领先](https://api.huanghaiwan.com/go/瑶瑶领先) | ¥9.9 / 384GB / 月 | 3 台 | 流量吃得多，SS + BGP 中转 |
-| [新华云（⚠️ 2026-12-14 复核：入口连续 5 天不可达）](https://api.huanghaiwan.com/go/新华云) | ¥5.19 / 20GB / 月 | 1 台 | 单人单机、用量很小，这档明文不支持 ChatGPT / Gemini / Netflix |
+| [新华云（✅ 2026-12-18 复核：入口已恢复）](https://api.huanghaiwan.com/go/新华云) | ¥5.19 / 20GB / 月 | 1 台 | 单人单机、用量很小，这档明文不支持 ChatGPT / Gemini / Netflix |
 | [悠兔](https://api.huanghaiwan.com/go/悠兔) | ¥39 / 150GB / 月 | 5 台 | 高客单稳定首选，团体档 366 元/月给 1500GB、20 台 |
 | [扬帆云](https://api.huanghaiwan.com/go/扬帆云) | ¥19.99 / 100GB / 月 | 2 台 | 只要两台，这档是等级一节点、200Mbps |
 

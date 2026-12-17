@@ -141,7 +141,7 @@ Kimi 自己这条线没什么好说，国内直连。**真正需要动网络的�
 | 注册海外 AI、长期养账号、订阅付费 | [仙路湾](https://api.huanghaiwan.com/go/仙路湾) | 原生 IP 家宽出口 + IEPL/IPLC 专线，¥10 起（50G / 3 台 / 400Mbps），优惠码 `xlw9` 九折 |
 | 挂着长任务、跑大文件、批量传资料 | [自由猫](https://api.huanghaiwan.com/go/自由猫) | MPTCP 多路复用，链路抖一下不至于把长连接掐断。长程 Agent 一跑半小时，断一次就得重来 |
 | 纯拉资料、灌上下文、不碰账号 | [瑶瑶领先](https://api.huanghaiwan.com/go/瑶瑶领先) | ¥9.9 / 30 天 384GB、¥19.8 / 30 天 768GB（3 台 / 6 台上限）；不带住宅 IP，别拿来养账号 |
-| 预算优先，且明确要开 ChatGPT / Gemini | [新华云（⚠️ 2026-12-14 复核：入口连续 5 天不可达）](https://api.huanghaiwan.com/go/新华云) | 注意分档：VIP1、VIP2 明确不支持 Gemini / ChatGPT，要选 VIP3 起的档位，¥10.39 起（20G / 3 台） |
+| 预算优先，且明确要开 ChatGPT / Gemini | [新华云（✅ 2026-12-18 复核：入口已恢复）](https://api.huanghaiwan.com/go/新华云) | 注意分档：VIP1、VIP2 明确不支持 Gemini / ChatGPT，要选 VIP3 起的档位，¥10.39 起（20G / 3 台） |
 
 选线路只讲一条纪律：**管账号的那条线和跑量的那条线分开。** 账号要出口归属长期不变，跑量要流量大单价低，两件事对线路的诉求几乎相反，硬塞进一条订阅，通常两头都不讨好。
 

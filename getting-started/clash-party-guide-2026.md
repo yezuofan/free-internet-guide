@@ -116,7 +116,7 @@ Clash Party 的差别在壳上：内置两个内核（Mihomo + 自家 Smart 内�
 
 | 服务商 | 目标档 | 价格 | 该档原文要点 |
 |:--|:--|--:|:--|
-| [新华云（⚠️ 2026-12-14 复核：入口连续 5 天不可达）](https://api.huanghaiwan.com/go/新华云) | vip3 50G | ¥11.69/月 | 50GB/月；解锁 VIP3 全部节点；Windows / iOS / Android / Mac 全平台通用；3 台设备 |
+| [新华云（✅ 2026-12-18 复核：入口已恢复）](https://api.huanghaiwan.com/go/新华云) | vip3 50G | ¥11.69/月 | 50GB/月；解锁 VIP3 全部节点；Windows / iOS / Android / Mac 全平台通用；3 台设备 |
 | [瑶瑶领先](https://api.huanghaiwan.com/go/瑶瑶领先) | 大流量套餐 | ¥9.9/月 | 等级 Lv.1；连接速度 300 Mbps；384GB 流量；3 台设备 |
 | [仙路湾](https://api.huanghaiwan.com/go/仙路湾) | 高级会员 | ¥20/月 | 中转线路 IEPL专线；机房IP + ISP住宅IP；100GB；5 台设备 |
 | [SS-ID](https://api.huanghaiwan.com/go/SS-ID) | 100G月流量 | ¥20/月 | IEPL专线加速；全球流媒体解锁；99.9%稳定运行保障；5 台设备 |

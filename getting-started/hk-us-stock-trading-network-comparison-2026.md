@@ -68,7 +68,7 @@
 |:--|--:|:--|:--|:--|
 | [自由猫 田园猫](https://api.huanghaiwan.com/go/自由猫) | ¥19.9 | 200GB / 10 台 | 500Mbps；解锁流媒体及 AI；90+ 节点；仅官方客户端 | 多设备长期在线 |
 | [仙路湾 高级会员](https://api.huanghaiwan.com/go/仙路湾) | ¥20 | 100GB / 5 台 | 中转线路 IEPL 专线；机房 IP + ISP 住宅 IP | 专线 + 住宅出口登券商 |
-| [新华云 vip3 110G（⚠️ 2026-12-14 复核：入口连续 5 天不可达）](https://api.huanghaiwan.com/go/新华云) | ¥14.29 | 110GB / 3 台 | 解锁 VIP3 全部节点；无限制速度；3 台同时在线 | 手机加电脑，预算优先 |
+| [新华云 vip3 110G（✅ 2026-12-18 复核：入口已恢复）](https://api.huanghaiwan.com/go/新华云) | ¥14.29 | 110GB / 3 台 | 解锁 VIP3 全部节点；无限制速度；3 台同时在线 | 手机加电脑，预算优先 |
 | [瑶瑶领先 大流量](https://api.huanghaiwan.com/go/瑶瑶领先) | ¥9.9 | 384GB / 3 台 | 等级 Lv.1；300Mbps | 只看盘，压预算 |
 | [SS-ID 100G](https://api.huanghaiwan.com/go/SS-ID) | ¥20 | 100GB / 5 台 | IEPL 专线加速；99.9% 稳定运行保障 | 稳字优先 |
 | [卡里云 白金 300G](https://api.huanghaiwan.com/go/卡里云) | ¥29.9 | 300GB / 5 台 | 含 IEPL 专线；包含全球节点与住宅 IP | 流量宽，顺带看直播 |
@@ -84,7 +84,7 @@
 
 ## 八、三种人怎么配
 
-- **白天港股、晚上看一眼美股**：一条线够。[仙路湾](https://api.huanghaiwan.com/go/仙路湾) ¥20 有 IEPL 专线 + 机房 IP 配 ISP 住宅 IP 的混合出口，登券商比纯机房段体面；预算紧就 [新华云（⚠️ 2026-12-14 复核：入口连续 5 天不可达）](https://api.huanghaiwan.com/go/新华云) vip3 110G ¥14.29。
+- **白天港股、晚上看一眼美股**：一条线够。[仙路湾](https://api.huanghaiwan.com/go/仙路湾) ¥20 有 IEPL 专线 + 机房 IP 配 ISP 住宅 IP 的混合出口，登券商比纯机房段体面；预算紧就 [新华云（✅ 2026-12-18 复核：入口已恢复）](https://api.huanghaiwan.com/go/新华云) vip3 110G ¥14.29。
 - **每晚真盯、多设备、财报季看直播**：一主一备。自由猫田园猫 ¥19.9/200GB/10 台当主力，备用挂 [卡里云](https://api.huanghaiwan.com/go/卡里云) 白金 ¥29.9 或 [悠兔](https://api.huanghaiwan.com/go/悠兔) ¥39，两家加起来五十块上下。
 - **仓位有分量、随时要动资金**：WGetCloud 精品 ¥139，买的是 SLA 和"出事有人管"，不是速度。
 

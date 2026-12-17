@@ -30,7 +30,7 @@
 |:--|--:|:--|:--|:--|
 | [自由猫 田园猫](https://api.huanghaiwan.com/go/自由猫) | ¥19.9 | 200GB / 10 台 | 500Mbps；解锁流媒体及 AI；90+ 节点；仅官方客户端 | 主力长期在线，工作室设备多 |
 | [仙路湾 基础会员](https://api.huanghaiwan.com/go/仙路湾) | ¥10 | 50GB / 3 台 | 普通入口；机房 IP + ISP 住宅 IP | 预算有限、要一个稳的出口登后台 |
-| [新华云 vip3 50G（⚠️ 2026-12-14 复核：入口连续 5 天不可达）](https://api.huanghaiwan.com/go/新华云) | ¥11.69 | 50GB / 3 台 | 解锁 VIP3 全部节点；支持 Gemini/ChatGPT/Netflix | 顺带要跑 AI 和看片 |
+| [新华云 vip3 50G（✅ 2026-12-18 复核：入口已恢复）](https://api.huanghaiwan.com/go/新华云) | ¥11.69 | 50GB / 3 台 | 解锁 VIP3 全部节点；支持 Gemini/ChatGPT/Netflix | 顺带要跑 AI 和看片 |
 | [瑶瑶领先 大流量](https://api.huanghaiwan.com/go/瑶瑶领先) | ¥9.9 | 384GB / 3 台 | 等级 Lv.1；连接速度 300Mbps | 纯跑量，采样库一次拉到底 |
 | [SS-ID 100G](https://api.huanghaiwan.com/go/SS-ID) | ¥20 | 100GB / 5 台 | IEPL 专线加速；全球流媒体解锁 | 要稳不要便宜，怕断流 |
 | [悠兔 每月 150G](https://api.huanghaiwan.com/go/悠兔) | ¥39 | 150GB / 5 台 | IEPL 专线，港新美日台，禁游戏/BT，动态倍率 | 老牌求省心；高客单稳定首选 |

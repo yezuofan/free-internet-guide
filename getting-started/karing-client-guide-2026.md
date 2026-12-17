@@ -49,7 +49,7 @@ Windows 10+（仅 64 位）、Android 8+、iOS 15+、macOS 12+、tvOS 17+、Linu
 | [仙路湾](https://api.huanghaiwan.com/go/仙路湾) | ¥10 / 50GB / 3 台 | 官方支持列表里 Clash、sing-box 一键导入 | 原生 IP 家宽、港台出口（码 `xlw9` 九折） |
 | [SS-ID](https://api.huanghaiwan.com/go/SS-ID) | ¥20 / 100GB / 5 台 | Clash、小火箭、Surge 直接导 | 办公商务，IEPL 专线 |
 | [瑶瑶领先](https://api.huanghaiwan.com/go/瑶瑶领先) | ¥9.9 / 384GB / 3 台 | SS 协议，通用客户端都能吃 | 纯跑量，¥0.026/GB |
-| [新华云（⚠️ 2026-12-14 复核：入口连续 5 天不可达）](https://api.huanghaiwan.com/go/新华云) | ¥5.19 起（VIP1 20GB / 1 台） | 官方写「全平台通用」，以面板为准 | 预算紧、只国内访问；VIP1 不给 AI 与流媒体 |
+| [新华云（✅ 2026-12-18 复核：入口已恢复）](https://api.huanghaiwan.com/go/新华云) | ¥5.19 起（VIP1 20GB / 1 台） | 官方写「全平台通用」，以面板为准 | 预算紧、只国内访问；VIP1 不给 AI 与流媒体 |
 | [自由猫](https://api.huanghaiwan.com/go/自由猫) | ¥8 / 30GB / 1 台 | 写明不支持第三方客户端 | 不用 Karing 的人；要用 Karing 就跳过 |
 
 ## 顺序别搞反
