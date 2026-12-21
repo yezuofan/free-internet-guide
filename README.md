@@ -443,6 +443,8 @@
 
 > 📖 **[2026年中评测更新 →](airport-reviews/feimao-mid-2026-review.md)** 完整竞品对比+场景推荐+FAQ
 
+> 🚨 **2026-12-22 入口实测**：`/go/肥猫云` 现在落到的注册页是**空白页**——302 到 `inv03.fcweba.cc`、再 301 到 `w02.fcwebb06.cc`，返回 200 但浏览器里一个字都没有（标题只剩两个 emoji）。叠上 12-01 那条社区风险提示（limbopro #196 累计 58 条），**这家先别充值**；入口恢复或换新域后我会更新这一行。
+
 [肥猫云官网](https://inv03.fcweba.cc/register?aff=ie8QEuE1)（主，原 feimao.cloud 已停用）
 
 >线路：BGP三线优化+纯专线出口
