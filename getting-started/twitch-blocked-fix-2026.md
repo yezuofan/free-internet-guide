@@ -34,14 +34,14 @@
 
 另外四个：assets.twitch.tv 明文 199.59.149.238 → DoH 151.101.2.214（被换）；passport.twitch.tv 明文 69.63.181.12（Facebook TFBNET2）→ 3.163.224.83（被换）；irc-ws.chat.twitch.tv 明文 174.36.228.136（SoftLayer）→ 52.40.157.18（被换）；usher.ttvnw.net 明文 18.164.174.102、DoH 143.204.126.65，两边都在 CloudFront 段，**没被换**。
 
-- 明文那列是 223.5.5.5、119.29.29.29、114.114.114.114、8.8.8.8 四个解析器发的查询，**四个答案一字不差**；假地址落在 Twitter 旧段、Facebook、Dropbox、OVH、LeaseWeb、香港两家小机房、IOFLOOD、Vultr 东京、韩国电信名下。IPv6 明文回 `2a03:2880:…:face:b00c:…`（脸书段），加密查询没有 AAAA 记录。
-- 隔了十一分钟复测，答案没变——不像 X 那次十分钟就换。**但这不代表能抄 hosts**：有的域名换、有的不换，你赌不赢。
+- 明文那列是 223.5.5.5、119.29.29.29、114.114.114.114、8.8.8.8 四个解析器发的查询，**同一刻四个答案一致**（16 个里 13 个是假的，三条例外见上）；假地址落在 Twitter 旧段、Facebook、Dropbox、OVH、LeaseWeb、香港两家小机房、IOFLOOD、Vultr 东京、韩国电信名下。IPv6 明文回 `2a03:2880:…:face:b00c:…`（脸书段），加密查询没有 AAAA 记录。
+- 隔了十一分钟复测，答案没变——不像 X 那次十分钟就换；我八点再查已经换了一批、四个解析器之间也开始分岔。**但这不代表能抄 hosts**：有的域名换、有的不换，你赌不赢。
 - `static.twitchcdn.net`、`static-cdn.jtvnw.net`、`usher.ttvnw.net` 明文和加密都是 CloudFront / Fastly 自己的段——**不是每条域名都被动手脚**。
 
 ## 真地址自报家门
 
-- `www.twitch.tv` 200，HTML 226,522 字节，gzip 后 80,810 字节；响应头写着 `twitch.lohp.countryCode=JP`（我这条出口在日本，地区按出口 IP 记）。
-- 首页预连三条：两条 assets.twitch.tv，`gql.twitch.tv` 和 `usher.ttvnw.net` 各一条——**光开首页就要连四个域名**。
+- `www.twitch.tv` 200，HTML 226,522 字节，Brotli 后 80,810 字节；响应头写着 `twitch.lohp.countryCode=JP`（我这条出口在日本，地区按出口 IP 记）。
+- 首页 preconnect 三条：`assets.twitch.tv`、`gql.twitch.tv`（crossOrigin）、`usher.ttvnw.net`（crossOrigin）；另有六条 dns-prefetch（passport、assets、gql、irc-ws.chat、hermes、usher）——**加上主站，光开首页就要连四个域名**。
 - 全页引用：assets 118 处、www 34、gql 4、usher 2、static-cdn 2、passport / irc-ws / hermes / m.twitch.tv 各 1。
 - 两个 preload 资源：settings.js 39,015 字节（压缩后 13,029）、core.css 101,404 字节（压缩后 14,064）；首页壳子压缩后约 107,903 字节。
 - 根路径探活：`gql.twitch.tv` 400，JSON 原话是 `The "Client-ID" header is missing from the request.`；`usher.ttvnw.net` 403；assets 404；static-cdn 404；irc-ws 400——**400/403 说明域名活着**，别判死。
@@ -88,7 +88,7 @@ Twitch 在 2024 年 2 月 27 日关掉韩国业务，官方理由就是当地网
 
 这 8 档里每 GB 单价最低的是瑶瑶领先（¥0.0258），最高的是 MESL 那一档（¥0.25），差九倍多。每行只抄该档原文：瑶瑶领先「等级 Lv.1；连接速度 600 Mbps」、贝雪云「Lv1节点：港/新/日/美，300Mbps，含ChatGPT(美国)」、自由猫「爆款；500Mbps；解锁流媒体及AI；90+节点；仅官方客户端」、SakuraCat「进阶节点26地区；限速较宽松」、仙路湾「每月流量 300 GB；设备限制 10 台设备；中转线路 专线；IP 类型 ISP 住宅 IP」、扬帆云「2Gbps·全等级节点含全IEPL专线·买3送1·解锁流媒体」、MESL「170+全球优质节点和家宽节点；最高10Gbps带宽，BGP+IPLC+IEPL专线中继」、SS-ID「IEPL专线加速；全球流媒体解锁；99.9%稳定运行保障」。
 
-每天一两个小时：贝雪云 ¥19.8 的 320GB 或瑶瑶领先 ¥19.8 的 768GB。十台设备家里一起看：自由猫 ¥19.9（10 台，但原文写「仅官方客户端」，要上路由器或 Streamlink 就别选）或仙路湾旗舰 ¥50（10 台、专线）。一天三小时以上要晚高峰稳：扬帆云 LV4 ¥49.99（700GB、全IEPL）、SS-ID ¥72（IEPL），预算紧就 SakuraCat ¥13.8。
+每天一两个小时：贝雪云 ¥19.8 的 320GB 或瑶瑶领先 ¥19.8 的 768GB。十台设备家里一起看：自由猫 ¥19.9（10 台，但原文写「仅官方客户端」，要上路由器或 Streamlink 就别选）或仙路湾旗舰 ¥50（10 台、专线）。一天三小时以上（月 240GB 起）要晚高峰稳：扬帆云 LV4 ¥49.99（700GB、全IEPL）、SS-ID ¥72（IEPL）；一天只看到两小时出头、预算紧的话 SakuraCat ¥13.8 的 210GB 够用（按 1080p60 只够 78 小时）。
 
 ## 更多阅读
 
