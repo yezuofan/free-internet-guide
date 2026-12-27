@@ -124,6 +124,6 @@ mail.google.com 的 IPv6 是 `2607:f8b0:4007:80b::2005`，Google 自家段。十
 | [仙路湾](https://api.huanghaiwan.com/go/仙路湾) | 高级会员 | ¥20 | 100GB | 5 台 | ¥0.20 | 专线；ISP 住宅 IP |
 | [SS-ID](https://api.huanghaiwan.com/go/SS-ID) | 100G月流量 | ¥20 | 100GB | 5 台 | ¥0.20 | IEPL专线加速；全球流媒体解锁 |
 
-这 8 档里每 GB 最低是瑶瑶领先 ¥0.0258，最高是仙路湾与 SS-ID 并列 ¥0.20（差 7.8 倍）。只求能开网页手机：瑶瑶领先那档够；天天登录、怕风控：挑该档原文写住宅 IP 的（仙路湾高级、大象网络高级、卡里云 300G 白金）。年付：仙路湾高级 ¥204（折 ¥17/月，比按月省 36）、自由猫流浪猫 ¥122（折 ¥10.17/月，省 22）、贝雪云 Premium 优质 ¥198（折 ¥16.5/月）；夜煞云与 SS-ID 只挂月付价，别猜年付。
+这 8 档里每 GB 最低是瑶瑶领先 ¥0.0258，最高是仙路湾与 SS-ID 并列 ¥0.20（差 7.8 倍）。只求能开网页手机：瑶瑶领先那档够；天天登录、怕风控：挑该档原文写住宅 IP 的（仙路湾高级、大象网络高级、卡里云 300G 白金）。年付：仙路湾高级 ¥204（折 ¥17/月，比按月省 36）、自由猫流浪猫 ¥122（折 ¥10.17/月，省 22）、贝雪云 Premium 优质 ¥198（折 ¥16.5/月）；表里那两档（夜煞云 Medium、SS-ID 100G）只挂月付价，别猜年付。
 
 总榜见 [机场推荐总表](https://huanghaiwan.com/posts/airport-ranking-july-2026/)。同型排障文：[YouTube 打不开](https://huanghaiwan.com/posts/youtube-blocked-fix-2026/)、[Pixiv 打不开](https://huanghaiwan.com/posts/pixiv-blocked-fix-2026/)、[GitHub 打不开](https://huanghaiwan.com/posts/github-blocked-fix-2026/)、[DNS 污染怎么判断](https://huanghaiwan.com/posts/dns-pollution-guide-2026/)。
