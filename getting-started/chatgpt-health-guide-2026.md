@@ -103,14 +103,16 @@ Health 的流量需求极低（纯文字问答一个月 1~2GB；一周传 20 次
 | 机场 | 档位 | 月费 | 流量 / 设备 | 该档原文要点 |
 |:--|:--|--:|:--|:--|
 | [瑶瑶领先](https://api.huanghaiwan.com/go/瑶瑶领先) | 大流量套餐 | ¥9.9 | 384GB / 3 台 | 「等级 Lv.1」「连接速度 300 Mbps」 |
-| [夜煞云](https://api.huanghaiwan.com/go/夜煞云) | Medium Plan | ¥10 | 每 30 天 138GB / 不限 | 「中国大陆 BGP 中继」「最高可达 2000Mbps 带宽」「ChatGPT 服务访问解锁」「仅限个人使用」 |
 | [新华云](https://api.huanghaiwan.com/go/新华云) | [vip3]20G | ¥10.39 | 20GB / 3 台 | 「解锁 [VIP3] 全部节点」「支持 Gemini / ChatGPT / Netflix 等 AI 与流媒体」 |
+| [FlyingBird](https://api.huanghaiwan.com/go/FlyingBird) | 青铜套餐 | ¥15 | 100GB / 不限 | 「不限制速度」「流媒体解锁」「全节点支持ChatGPT等AI工具」「支持大陆及海外全球用户使用」 |
 | [贝雪云](https://api.huanghaiwan.com/go/贝雪云) | Premium 优质 | ¥19.8 | 320GB / 3 台 | 「Lv1节点：港/新/日/美，300Mbps，含ChatGPT(美国)」 |
 | [自由猫](https://api.huanghaiwan.com/go/自由猫) | 田园猫 | ¥19.9 | 200GB / 10 台 | 「500Mbps」「解锁流媒体及AI」「90+节点」「仅官方客户端」 |
 | [卡里云](https://api.huanghaiwan.com/go/卡里云) | 每月 300G 白金全专线 | ¥29.9 | 300GB / 5 台 | 「包含全球节点与住宅IP」「含IEPL专线」「包年仅需356」 |
 | [大象网络](https://api.huanghaiwan.com/go/大象网络) | 高级套餐 | ¥35 | 300GB / 5 台 | 「核心节点全部是住宅IP，支持奈飞、ChatGPT、Claude」「120 Mbps」 |
 
-折成每 GB，这 7 档里最便宜的是瑶瑶领先（¥0.0258/GB），最贵的是新华云 [vip3]20G（¥0.5195/GB），差约 20 倍。同样的十块钱，夜煞云给 138GB、新华云 vip3 给 20GB，差 6.9 倍。设备数最松的是自由猫田园猫 10 台，瑶瑶领先、新华云 vip3、贝雪云都只给 3 台。想先短跑一段：贝雪云 Premium 年付 ¥198、自由猫田园猫年付 ¥202，但这种一年还没落地的功能，先月付更稳。
+（这张表今早本来排了一家 ¥10 的，测链接时它的面板站一直 502，就换成 FlyingBird 了。）
+
+折成每 GB，这 7 档里最便宜的是瑶瑶领先（¥0.0258/GB），最贵的是新华云 [vip3]20G（¥0.5195/GB），差约 20 倍。同样是十五到二十块钱这一档，FlyingBird 给 100GB、贝雪云给 320GB，差 3.2 倍。设备数最松的是 FlyingBird（不限）和自由猫田园猫（10 台），瑶瑶领先、新华云 vip3、贝雪云都只给 3 台。想先短跑一段：贝雪云 Premium 年付 ¥198、自由猫田园猫年付 ¥202，但这种一年还没落地的功能，先月付更稳。
 
 ## 九、常见问题
 
