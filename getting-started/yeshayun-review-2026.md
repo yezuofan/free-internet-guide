@@ -117,4 +117,4 @@ Mini Plan 是五档里唯一一张按年付款的：¥58 付一年，每 30 天 
 
 ## 十三、入口只有一个
 
-从[这里](https://api.huanghaiwan.com/go/夜煞云)进去，落地是面板注册页，不是哪个写着「官网」的导航站。想看整体价位分布，先翻[机场推荐总表](https://huanghaiwan.com/posts/airport-ranking-july-2026/)，按预算区间定位再回来挑档位。
+从[这里](https://api.huanghaiwan.com/go/夜煞云)进去，落地本该是面板注册页，不是哪个写着「官网」的导航站（今天这条落地页 502，见文首提示）。想看整体价位分布，先翻[机场推荐总表](https://huanghaiwan.com/posts/airport-ranking-july-2026/)，按预算区间定位再回来挑档位。
