@@ -46,3 +46,10 @@ Anthropic 支持名单没有大陆和香港，IP 归属地落在不支持地区�
 - 小而美高稳定：[悠兔](https://api.huanghaiwan.com/go/悠兔)
 
 月付起步，用得顺再考虑长周期：[访问云起机场官网](https://api.huanghaiwan.com/go/云起机场)。
+
+---
+
+## 相关阅读
+
+- [2026 机场推荐排名：30 家机场按需求场景横向对比评测](https://huanghaiwan.com/posts/airport-ranking-july-2026/) —— 现役与停推机场的完整对比表
+- [机场跑路名单与止损指南](https://huanghaiwan.com/posts/airport-comparison-2026/) —— 跑路前兆与中招后的止损步骤
