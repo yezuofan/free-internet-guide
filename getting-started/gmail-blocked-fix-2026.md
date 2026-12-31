@@ -1,5 +1,8 @@
 # 谷歌邮箱打不开怎么办？四层分诊：线路、登录、附件、收信（2026）
 
+> 🚨 **2027-01-01 更新：夜煞云已停推。** 短链后台 2027-01-01 标为 paused，`/go/夜煞云` 现在跳到站内停运提示页；面板域名 `mm.goyesha.com` 1 月 1 日连测是 502/503（Origin unavailable）。下面表里的夜煞云只当历史比价参考，**别新购、别续费**；找替代可以先看[瑶瑶领先](https://api.huanghaiwan.com/go/瑶瑶领先)（¥9.9/月 384GB、3 台）或[自由猫](https://api.huanghaiwan.com/go/自由猫)。
+
+
 > 本文是 [huanghaiwan.com 博客完整版](https://huanghaiwan.com/posts/gmail-blocked-fix-2026/)的压缩版。「谷歌邮箱打不开」不是一件事：中间夹着出口线路、账号登录、附件下载、收信配额四层，每层坏掉的样子不一样，解法还互相冲突。
 
 ## 太长不看版

@@ -1,5 +1,8 @@
 # 移动宽带国外网站打不开怎么办：运营商出口差异 + 六步排查（2026）
 
+> 🚨 **2027-01-01 更新：夜煞云已停推。** 短链后台 2027-01-01 标为 paused，`/go/夜煞云` 现在跳到站内停运提示页；面板域名 `mm.goyesha.com` 1 月 1 日连测是 502/503（Origin unavailable）。下面表里的夜煞云只当历史比价参考，**别新购、别续费**；找替代可以先看[瑶瑶领先](https://api.huanghaiwan.com/go/瑶瑶领先)（¥9.9/月 384GB、3 台）或[自由猫](https://api.huanghaiwan.com/go/自由猫)。
+
+
 > 本文最初发布于 [huanghaiwan.com](https://huanghaiwan.com/posts/china-mobile-broadband-overseas-access-2026/)
 
 同一个小区，移动 500M 晚八点 YouTube 转圈，电信 300M 看 4K 没压力。设备一样、路由器同一款、连的加速服务还是同一家——差的就是运营商。

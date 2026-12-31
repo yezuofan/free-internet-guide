@@ -1,5 +1,8 @@
 # Switch eShop 进不去：国行停服、区服、链路三层分开治（2026-12-24）
 
+> 🚨 **2027-01-01 更新：夜煞云已停推。** 短链后台 2027-01-01 标为 paused，`/go/夜煞云` 现在跳到站内停运提示页；面板域名 `mm.goyesha.com` 1 月 1 日连测是 502/503（Origin unavailable）。下面表里的夜煞云只当历史比价参考，**别新购、别续费**；找替代可以先看[瑶瑶领先](https://api.huanghaiwan.com/go/瑶瑶领先)（¥9.9/月 384GB、3 台）或[自由猫](https://api.huanghaiwan.com/go/自由猫)。
+
+
 > 本文是 [huanghaiwan.com 博客完整版](https://huanghaiwan.com/posts/switch-eshop-fix-2026/)的压缩版。「eShop 进不去」这五个字底下藏着三层完全不同的问题：国行机是服务没了，非国行是账号地区或链路，下载慢是分流。判错层，怎么折腾都没用。
 
 ## 太长不看版
