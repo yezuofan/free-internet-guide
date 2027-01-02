@@ -1,6 +1,6 @@
 # Grok 5 怎么用：1.8 万亿参数、22 万张 GPU 训 11 天，Beta 谁能申请、多少钱（2027）
 
-> 本文是 [huanghaiwan.com 博客完整版](https://huanghaiwan.com/ai/grok-5-guide-2027/)的压缩版。北京时间 1 月 1 日凌晨，SpaceX Super Intelligence 放出 Grok 5 的 Beta：1.8 万亿参数循环 Transformer，100 万亿 token，22 万张 GPU 训了 11 天。AA 智能指数 60 分排第三，但每任务成本把对手压到四分之一上下。
+> 本文是 [huanghaiwan.com 博客完整版](https://huanghaiwan.com/ai/grok-5-guide-2027/)的压缩版。北京时间 1 月 1 日凌晨，SpaceX Super Intelligence 放出 Grok 5 的 Beta：1.8 万亿参数循环 Transformer，100 万亿 token，22 万张 GPU 训了 11 天。AA 智能指数 60 分排第三，但每任务成本把 Opus 5.6 压到三成上下。
 
 ## 太长不看
 
@@ -8,7 +8,7 @@
 - **规模**：1.8 万亿参数循环 Transformer，100 万亿 token，220,000 张 NVIDIA GPU，11 天，新 C++ 训练栈。
 - **跑分**：AA Intelligence Index v5.1.1 得 60（Grok 4.7 是 34），低于 Claude Opus 5.6 的 65、GPT-6.3 Astra 的 61，只比 Gemini 4 Neon 的 59 高 1 分。
 - **价格**：每百万 token 输入 2 美元、输出 6 美元、缓存 0.20 美元；Beta 期五折（$1 / $3 / $0.10）；prompt 到 256K 整单按长价（$4 / $12）；上下文 576K，Beta 后 1M 按 3 倍标准价。
-- **谁能用**：Beta 申请页（`grok.com/grok-5-beta`）、Ultra 订阅（网页 $200/月，App Store 里 $259.99）、企业客户找客户团队；API 只向部分企业团队开放。
+- **谁能用**：Beta 申请页（`grok.com/grok-5-beta`）、Ultra 订阅（网页 $200/月，App Store 里 $259.99）、企业客户找客户团队、Grok Build 四条路；API 只向部分企业团队开放。
 - **便宜在哪**：CodeBench 4.1 每任务 $4.27 对 Opus 5.6 的 $15.62；AA Briefcase $7.93 对 GPT-6.3 Astra 的 $17.58。
 
 ## 一、改名改了三次
